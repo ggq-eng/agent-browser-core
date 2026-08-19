@@ -1,3 +1,22 @@
 # agent-browser-core
 
-Initial commit.
+> 来源分类：**待确认** ｜ 导出批次：review
+
+OpenClaw skill for the agent-browser CLI (Rust-based with Node.js fallback) enabling AI-friendly web automation with snapshots, refs, and structured commands.
+
+## 安装
+
+把本文件夹整体复制到 WorkBuddy 技能目录：
+
+```bash
+cp -r . ~/.workbuddy/skills/agent-browser-core        # 用户级
+# 或
+cp -r . <项目>/.workbuddy/skills/agent-browser-core   # 项目级
+```
+
+重启/刷新 WorkBuddy 后即可在对话中触发。
+
+## 说明
+
+- 本技能从本地 WorkBuddy 环境导出，**所有真实密钥已脱敏为占位符**，使用前请配置你自己的 API Key。
+- 若来自技能市场（文件夹名以 `__skillhub` 结尾），版权归原作者，请遵守其许可证。
